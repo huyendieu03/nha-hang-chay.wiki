@@ -1,0 +1,17 @@
+Thật khó để mô tả nhưng có một cảm giác vui vẻ, phấn khích và hạnh phúc đến từ việc ăn một chế độ ăn thuần chay sống. Cho dù đó là từ mức độ serotonin tăng lên (một chất hóa học trong não tạo ra cảm giác hạnh phúc và vui vẻ), đến hình ảnh cơ thể được cải thiện, tinh thần minh mẫn và năng lượng, ăn một chế độ ăn thuần chay sống sẽ dẫn đến một tâm trạng tuyệt vời! Không, tôi rút lại! Một tâm trạng tuyệt vời, một cảm giác vui vẻ và bình yên và kết nối với bản thân và những người khác mà trước đây bạn đã không còn nữa.
+
+Tìm hiểu thêm các nhà hàng chay ngon tại Hà Nội: nha hang chay ngon
+
+Khi bạn ăn thức ăn nấu chín, bạn đang tự làm mình tê liệt với những thức ăn đã chết và hủy hoại sức khỏe của bạn. Thực sự không có ở giữa. Với mỗi bit, bạn đang xây dựng sức khỏe hoặc phá hủy nó. Khi chế độ ăn của bạn là thuần chay và còn sống với các enzym sống, bạn bắt đầu cảm thấy sống động hơn. Điều đó không xảy ra trong một sớm một chiều, và tất nhiên phải trải qua quá trình giải độc về tinh thần và thể chất, nhưng về lâu dài, bạn sẽ cảm thấy tâm trạng phấn chấn hơn và cảm thấy vui vẻ hơn rất nhiều.
+
+Xem thêm: https://twitter.com/vnminhchay/status/1277826730200141824
+
+Có nhiều lý do để giải thích điều này. Trước hết, thực phẩm thực vật làm tăng mức serotonin, một hóa chất tốt cho não bộ của bạn. Cũng như ăn thuần chay sống dẫn đến chất hóa học của não tốt hơn và sức khỏe của não. Ngay cả mức độ thích nghi của bạn cũng tăng lên và điều này giúp bạn đối phó với căng thẳng. Có sức khỏe tổng thể tốt hơn thường dẫn đến cảm giác tốt hơn. Một chế độ ăn thuần chay thô cung cấp cho bạn nhiều năng lượng hơn và năng lượng luôn là niềm vui và thú vị để có được. Thêm vào đó, bạn sẽ không bị đau và dễ chạm vào cảm xúc của mình hơn. Cá nhân tôi nhận thấy bằng cách ăn thuần chay sống, rằng tôi có thể đi vào trạng thái thư giãn sâu có thể so sánh với việc massage 90 phút tuyệt vời.
+
+Một lý do khác mà ăn thuần chay sống khiến bạn cảm thấy rất tốt là bạn cảm thấy như bạn đang làm điều gì đó tốt cho bản thân và thế giới. Bạn cảm thấy tốt khi chăm sóc bản thân và sức khỏe của mình. Đó là một hành trình trong việc làm chủ bản thân và kỷ luật. Cũng như một hành trình mà bạn đang học hỏi những điều mới mẻ về sức khỏe và bản thân. Thông thường, mọi người phát triển hoặc tăng cường kết nối với tâm linh, điều này cảm thấy có ý nghĩa và dẫn đến cảm giác yên bình sâu sắc. Tôi thấy rằng thực phẩm thuần chay thô giúp bạn đánh thức mục đích của mình và buộc bạn phải ngừng làm những điều không khiến bạn hạnh phúc. Về cơ bản, bạn buộc phải rời bỏ tất cả các BS dẫn đến hạnh phúc.
+
+Tìm hiểu thêm: https://www.pinterest.com/pin/577657089696485300
+
+Bạn rõ ràng trông đẹp hơn và cũng hào hứng với những lợi ích tiếp theo trong hành trình thuần chay thô của bạn. Đó là một quá trình tự chuyển đổi, nơi bạn đang trở thành phiên bản siêu phàm của chính mình, và có rất nhiều điều để khám phá. Nó giống như bạn lại là một đứa trẻ với sự tò mò và thắc mắc về thế giới.
+
+Vì vậy, bạn trông đẹp hơn, có nhiều năng lượng hơn, có chất hóa học não cân bằng và khỏe mạnh, và đang ăn thức ăn sống, bằng cách nào đó khiến bạn cảm thấy sống động hơn. Thêm vào đó, bạn thức dậy mỗi ngày trông đẹp hơn và tốt hơn, cộng với việc trải nghiệm những lợi ích mới. Thật thú vị!
