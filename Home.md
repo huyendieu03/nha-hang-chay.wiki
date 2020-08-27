@@ -1,6 +1,6 @@
 Thật khó để mô tả nhưng có một cảm giác vui vẻ, phấn khích và hạnh phúc đến từ việc ăn một chế độ ăn thuần chay sống. Cho dù đó là từ mức độ serotonin tăng lên (một chất hóa học trong não tạo ra cảm giác hạnh phúc và vui vẻ), đến hình ảnh cơ thể được cải thiện, tinh thần minh mẫn và năng lượng, ăn một chế độ ăn thuần chay sống sẽ dẫn đến một tâm trạng tuyệt vời! Không, tôi rút lại! Một tâm trạng tuyệt vời, một cảm giác vui vẻ và bình yên và kết nối với bản thân và những người khác mà trước đây bạn đã không còn nữa.
 
-Tìm hiểu thêm các nhà hàng chay ngon tại Hà Nội: nha hang chay ngon
+Tìm hiểu thêm các nhà hàng chay ngon tại Hà Nội: [nha hang chay ngon](https://minhchay.com/nha-hang-chay/)
 
 Khi bạn ăn thức ăn nấu chín, bạn đang tự làm mình tê liệt với những thức ăn đã chết và hủy hoại sức khỏe của bạn. Thực sự không có ở giữa. Với mỗi bit, bạn đang xây dựng sức khỏe hoặc phá hủy nó. Khi chế độ ăn của bạn là thuần chay và còn sống với các enzym sống, bạn bắt đầu cảm thấy sống động hơn. Điều đó không xảy ra trong một sớm một chiều, và tất nhiên phải trải qua quá trình giải độc về tinh thần và thể chất, nhưng về lâu dài, bạn sẽ cảm thấy tâm trạng phấn chấn hơn và cảm thấy vui vẻ hơn rất nhiều.
 
